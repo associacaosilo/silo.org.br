@@ -3,7 +3,7 @@ published: true
 layout: post
 title: 'Open Call for Volunteers 2027'
 description: 'Apply by January 31, 2027 to offer volunteer workshops, courses, and services at Silo’s headquarters in Serrinha do Alambari (Resende, RJ).'
-cover: media/images/noticias/banner_voluntariado_2027_google_forms.png
+cover: media/images/cover5.jpg
 category:
   - silo
   - noticias
@@ -12,10 +12,6 @@ swipebox:
 lang: en
 ref: chamada-aberta-voluntariado-2027
 ---
-
-## **Open Call for Volunteers 2027**
-
-### **December 16, 2026**
 
 ## **Citizenship beyond the ballot box**
 

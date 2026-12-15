@@ -3,7 +3,7 @@ published: true
 layout: post
 title: 'Chamada Aberta de Voluntariado 2027'
 description: 'Inscrições até 31/01/2027 para oferecer oficinas, cursos e atendimentos voluntários na sede da Silo, na Serrinha do Alambari (Resende, RJ).'
-cover: media/images/noticias/banner_voluntariado_2027_google_forms.png
+cover: media/images/cover5.jpg
 category:
   - silo
   - noticias
@@ -12,10 +12,6 @@ swipebox:
 lang: pt
 ref: chamada-aberta-voluntariado-2027
 ---
-
-## **Chamada Aberta de Voluntariado 2027**
-
-### **16 de dezembro de 2026**
 
 ## **Cidadania para além das urnas**
 
